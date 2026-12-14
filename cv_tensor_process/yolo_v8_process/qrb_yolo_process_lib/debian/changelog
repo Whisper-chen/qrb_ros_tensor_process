@@ -1,0 +1,19 @@
+ros-lyrical-qrb-yolo-process (1.0.2) resolute; urgency=medium
+
+  * Update source code to accommodate tensor changes in the AI model.
+
+ -- Xiao Li <xiaolee@qti.qualcomm.com>  Wed, 26 Nov 2025 17:44:55 +0800
+
+ros-lyrical-qrb-yolo-process (1.0.0) resolute; urgency=medium
+
+  * refine package dependency info
+
+ -- Xiao Li <xiaolee@qti.qualcomm.com>  Wed, 20 Aug 2025 15:57:24 +0800
+
+ros-lyrical-qrb-yolo-process (0.0.1) resolute; urgency=high
+
+  * First release for Debian package.
+
+ -- Xiao Li <xiaolee@qti.qualcomm.com>  Tue, 24 Jun 2025 06:17:22 -0000
+
+

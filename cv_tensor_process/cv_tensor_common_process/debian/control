@@ -1,0 +1,12 @@
+Source: ros-lyrical-qrb-ros-cv-tensor-common-process
+Section: misc
+Priority: optional
+Maintainer: Xiao Li <xiaolee@qti.qualcomm.com>
+Build-Depends: debhelper-compat(=13), libopencv-dev, ros-lyrical-ament-cmake-auto, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-cv-bridge, ros-lyrical-lib-mem-dmabuf, ros-lyrical-qrb-ros-tensor-list-msgs, ros-lyrical-qrb-ros-transport-image-type, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-ros-cv-tensor-common-process
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-cv-bridge, ros-lyrical-lib-mem-dmabuf, ros-lyrical-qrb-ros-tensor-list-msgs, ros-lyrical-qrb-ros-transport-image-type, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-sensor-msgs, ros-lyrical-std-msgs
+Description: Provided ROS nodes for pre-processing in CV AI models.

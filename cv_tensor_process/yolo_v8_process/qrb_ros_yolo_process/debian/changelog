@@ -1,0 +1,13 @@
+ros-lyrical-qrb-ros-yolo-process (1.0.0-1) resolute; urgency=medium
+
+  * refine package dependency info
+
+ -- Xiao Li <xiaolee@qti.qualcomm.com>  Wed, 20 Aug 2025 16:01:25 +0800
+
+ros-lyrical-qrb-ros-yolo-process (1.0.0) resolute; urgency=high
+
+  * First release for Debian package.
+
+ -- Xiao Li <xiaolee@qti.qualcomm.com>  Tue, 24 Jun 2025 06:33:09 -0000
+
+
