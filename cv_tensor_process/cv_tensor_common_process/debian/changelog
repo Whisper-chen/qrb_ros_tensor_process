@@ -2,7 +2,7 @@ ros-lyrical-qrb-ros-cv-tensor-common-process (1.0.0) resolute; urgency=medium
 
   * Update package dependency info.
 
- -- Xiao Li <xiaolee@qti.qualcomm.com>>  Wed, 20 Aug 2025 13:10:39 +0800
+ -- Xiao Li <xiaolee@qti.qualcomm.com>  Wed, 20 Aug 2025 13:10:39 +0800
 
 ros-lyrical-qrb-ros-cv-tensor-common-process (0.0.0) resolute; urgency=high
 
